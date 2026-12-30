@@ -53,29 +53,6 @@ The system uses sensor-based vehicle detection to support automated traffic sign
 - Real-time sensor input processing.
 - Embedded hardware and software integration.
 
-## 📂 Project Structure
-
-```text
-Smart-Traffic-Light-System-Arduino/
-│
-├── Code/
-├── Images/
-├── Documentation/
-└── README.md
-```
-
-## 📸 Project Gallery
-
-Add your actual project photographs below.
-
-### Hardware Prototype
-![Smart Traffic Light Prototype](Images/project-prototype.jpg)
-
-### Circuit Diagram
-![Circuit Diagram](Images/circuit-diagram.png)
-
-### Working Demonstration
-![Project Working](Images/project-working.jpg)
 
 ## 📚 Key Learning Outcomes
 
